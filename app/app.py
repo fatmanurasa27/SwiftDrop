@@ -2,7 +2,7 @@ from flask import Flask
 
 app = Flask(__name__)
 
-@app.main('/')
+@app.route('/')
 def hello():
     return """
     <!DOCTYPE html>
